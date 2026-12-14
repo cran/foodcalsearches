@@ -1,0 +1,17 @@
+Package: foodcalsearches
+Type: Package
+Title: Most-Searched Food Calorie Questions in 36 Languages
+Version: 0.1.0
+Authors@R: person("Alex", "Bell", email = "strawbelly.app@gmail.com", role = c("aut", "cre"))
+Description: Average monthly Google search volumes for the calorie question of 100 everyday foods in 36 languages, using each language's own phrasing (for example 'kalorien banane'). Volumes were measured with Google Ads Keyword Planner in November 2026 across the countries where each language is spoken. Useful for teaching data visualisation, text handling across scripts and cross-cultural food interest. Data archived at <doi:10.5281/zenodo.24405999>.
+License: CC BY 4.0
+URL: https://snowbelly.app/data/most-searched-foods-calories/
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 3.6)
+NeedsCompilation: no
+Packaged: 2026-11-20 19:56:57 UTC; shailebhyanand
+Author: Alex Bell [aut, cre]
+Maintainer: Alex Bell <strawbelly.app@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-14 14:30:16 UTC
